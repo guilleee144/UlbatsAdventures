@@ -48,7 +48,7 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
         var kb = Keyboard.current;
-        if (kb == null) return;
+        if (kb == null || Time.timeScale == 0f) return;   // ignore input while paused
 
         // Timers
         if (cooldownTimer > 0f) cooldownTimer -= Time.deltaTime;
