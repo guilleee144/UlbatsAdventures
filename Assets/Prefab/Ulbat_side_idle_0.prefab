@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 7010257857712804982}
   - component: {fileID: 3957206153536436726}
   - component: {fileID: 7415126757349442993}
+  - component: {fileID: 5502541613859568929}
   m_Layer: 0
   m_Name: Ulbat_side_idle_0
   m_TagString: Untagged
@@ -227,3 +228,18 @@ MonoBehaviour:
   lifeUpSound: {fileID: 8300000, guid: 23ff7126947a6074e8ca671a655a43f0, type: 3}
   respawnAtCheckpointOnHit: 1
   fallY: -8
+--- !u!114 &5502541613859568929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8753857674611971891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f6530a681ab63344b306f49e679aca5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutline
+  outlineMaterial: {fileID: 2100000, guid: 312c9d438b3b09740a739f4b1780a9ab, type: 2}
+  pixelsPerUnit: 32
+  thicknessInPixels: 1
